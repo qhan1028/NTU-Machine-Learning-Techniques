@@ -2,8 +2,6 @@
 
 ---
 
-* b03902089 林良翰
-
 ### Random Forest
 
 #### 1.
@@ -224,24 +222,24 @@
 
 #### 12.
 
-![12](/Users/Qhan/mlt2017/hw8/12.png)
+![12](graph/12.png)
 
 #### 13.
 
-![13](/Users/Qhan/Desktop/13.png)
+![13](graph/13.png)
 
 #### 14.
 
-![14](/Users/Qhan/Desktop/14.png)
+![14](graph/14.png)
 
 * The $E_{in}$ goes down to $0$ immediately, but $E_{out}$ converges to a value instead.
 
 #### 15.
 
-![15](/Users/Qhan/mlt2017/hw8/15.png)
+![15](graph/15.png)
 
 #### 16.
 
-![16](/Users/Qhan/mlt2017/hw8/16.png)
+![16](graph/16.png)
 
 * The $E_{out}(G_t)$ is higher than $E_{in}(G_t)$, and both converge to some values.

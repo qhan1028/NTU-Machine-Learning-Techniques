@@ -1,7 +1,5 @@
 # Machine Learning Techniques HW7
 
-B03902089 資工三 林良翰
-
 ### Boosting
 
 #### 1. 
