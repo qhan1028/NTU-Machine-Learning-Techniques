@@ -1,7 +1,5 @@
 # Machine Learning HW6
 
-B03902089 資工三 林良翰
-
 ### Descent Methods for Probabilistic SVM
 
 * Probabilistic SVM: $\min\limits _{ A,B }{ \frac { 1 }{ N } \sum\limits _{ n=1 }^{ N }{ \ln { \left( 1+\exp\left( -{ y }_{ n }\left( A \cdot \left( { w }_{ SVM }^{ T }\phi \left( { x }_{ n } \right) +{ b }_{ SVM } \right) +B \right)  \right)  \right)  }  }  }$
